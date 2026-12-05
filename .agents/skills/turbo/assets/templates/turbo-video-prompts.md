@@ -119,7 +119,7 @@ Duration: <Y> seconds. Vertical 9:16 authentic everyday Indonesian home affiliat
 - [ ] Musik sesuai suasana rumahan, SFX nyata tersinkronisasi, bebas *audio clipping*; tidak ada tabel ringkasan terpisah; setiap panel tampil satu kali; urutan output tepat `1–8` dengan `## Voice Over` paling akhir.
 
 **Voice Over**
-- [ ] Hanya ada `1` versi VO terbaik `15` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, tanpa kata `"keranjang kuning"`, angka ditulis huruf/kata, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 15` *(atau `N/A`)*.
+- [ ] Hanya ada `1` versi VO terbaik `15` detik (atau dinyatakan tidak digunakan dengan alasan singkat), memakai hook non-brosur, kontras realita/dampak harian (bukan daftar fitur), CTA kontekstual bebas `"keranjang kuning"`, kalimat pendek `3–7` kata ramah TTS, angka huruf, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos `dialogue_timing.py --max-duration 15` *(atau `N/A`)*.
 
 ---
 
@@ -128,7 +128,7 @@ Duration: <Y> seconds. Vertical 9:16 authentic everyday Indonesian home affiliat
 **VOICE OVER — 15 DETIK**
 
 ```text
-<Tulis satu naskah VO 15 detik terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, tanpa kata "keranjang kuning", jeda dengan tanda baca>
+<Tulis satu naskah VO 15 detik terbaik lengkap dari awal sampai akhir — hook pengakuan/koreksi bukan tanya brosur, kontras realita + dampak harian bukan daftar fitur, CTA kontekstual tanpa "keranjang kuning", kalimat pendek 3–7 kata ramah TTS, angka ditulis huruf>
 ```
 
 - **Voice character:** <karakter suara yang direkomendasikan>

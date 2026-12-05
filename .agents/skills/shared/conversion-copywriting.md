@@ -4,7 +4,7 @@ Copywriting affiliate bertugas menghentikan guliran jari (*scroll-stop*) dalam 2
 
 ## 1. Formula Hook Bahasa Indonesia (Maksimal 2 Detik Pertama)
 
-Hook harus berpasangan dengan visual pembuka yang kontras atau aksi yang langsung terjadi:
+Hook harus berpasangan dengan visual pembuka yang kontras atau aksi yang langsung terjadi. **Hindari hook brosur klise** yang langsung ketebak sebagai iklan (*"Masih susah...?"*, *"Sering kesel...?"*, *"Halo guys..."*); prioritaskan **pengakuan pribadi** (*"Baru ngeh..."*), **skeptis jujur** (*"Jujur, awalnya aku kira..."*), **koreksi tajam**, atau **proof-first**:
 
 | Tipe Hook | Pola Kalimat | Contoh Natural |
 |---|---|---|
@@ -23,7 +23,10 @@ Hook harus berpasangan dengan visual pembuka yang kontras atau aksi yang langsun
 
 ## 3. Bank Variasi CTA (Keranjang & Link)
 
-Sesuaikan penempatan keranjang dengan platform target:
+Sesuaikan penempatan keranjang dengan platform target dan buat **CTA kontekstual** yang memberi alasan klik nyata (terhubung ke masalah/manfaat, bukan sekadar *"Cek di bawah"* generik, tanpa `"keranjang kuning"` dan tanpa kelangkaan fiktif):
+
+- **Problem-Contrast CTA:** "Kalau di rumah masih pakai yang lama, mending intip yang ini di bawah."
+- **Time-Saver CTA:** "Biar beberes nggak makan waktu lagi, cek variannya di bawah ya."
 
 - **Soft-Urgency**: "Mumpung stok variannya masih lengkap, langsung cek di keranjang kiri bawah ya."
 - **Problem-Closer**: "Biar nggak repot manjat kursi lagi pas beberes, mending siapin satu dari keranjang sekarang."

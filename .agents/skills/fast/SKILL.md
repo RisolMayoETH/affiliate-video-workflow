@@ -205,7 +205,7 @@ Sebelum menyelesaikan output `/fast`, periksa dan isi seluruh kotak cek ini (can
 - [ ] Tidak ada tabel ringkasan babak & durasi terpisah; setiap panel hanya tampil satu kali; urutan output tepat `1–8` dengan `## Voice Over` paling akhir.
 
 **Voice Over**
-- [ ] Hanya ada `1` versi VO terbaik (atau tertulis tidak digunakan beserta alasan singkat), gaya percakapan teman yang natural, tidak menyebut `"keranjang kuning"`, seluruh angka ditulis dengan huruf/kata, tanpa klaim tak terverifikasi, dan file internal `_vo-timing.md` lolos validasi `dialogue_timing.py` *(atau `N/A`)*.
+- [ ] Hanya ada `1` versi VO terbaik (atau tertulis tidak digunakan beserta alasan singkat), memakai hook non-brosur, kontras realita/dampak harian (bukan daftar fitur), CTA kontekstual bebas `"keranjang kuning"`, kalimat pendek ramah TTS (`3–7` kata), angka huruf, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos `dialogue_timing.py` *(atau `N/A`)*.
 
 ---
 
@@ -233,9 +233,11 @@ Bagian `## Voice Over` wajib berada **paling akhir** setelah `Editing & Final As
 - **Jika VO tidak digunakan:** Tampilkan subjudul `**VOICE OVER — TIDAK DIGUNAKAN**` diikuti `1–2` kalimat alasan singkat. Jangan membuat file `_vo-timing.md`, dan tandai item validasi VO di checklist sebagai `N/A`.
 
 ### Aturan Penulisan & Dialogue Engine (`dialogue-engine.md`)
-- **Bahasa Indonesia Lisan Seperti Teman:** Pakai bahasa percakapan harian (*nggak*, *banget*, *kirain*, *ternyata*, *langsung*), hindari bahasa iklan formal atau klise AI (*"wajib banget punya!"*).
+- **Anti-Hook Brosur Klise:** Dilarang membuka dengan pertanyaan iklan klise (*"Masih susah...?"*, *"Sering kesel...?"*, *"Halo guys..."*). Mulai dengan pengakuan pribadi (*"Baru ngeh..."*), skeptis jujur (*"Jujur, awalnya aku kira..."*), koreksi tajam, atau bukti langsung.
+- **Kontras Realita & Dampak Harian (Bukan Daftar Fitur):** Jangan membacakan daftar fitur seperti deskripsi toko; ubah menjadi kontras ekspektasi vs realita (*"Kirain ..., ternyata ..."*) dan dampak harian di rumah (*"lantai nggak becek lagi"*).
+- **Kalimat Pendek Ramah TTS & Bahasa Lisan:** Pecah naskah menjadi kalimat pendek `3–7` kata yang ramah TTS maupun rekaman manusia, dengan bahasa percakapan harian (*nggak*, *banget*, *kirain*, *ternyata*, *mending*).
 - **Selaras 4 Babak & Tidak Repetitif:** Ikuti alur `Hook → Demo → Manfaat → CTA`, jangan membaca teks overlay di layar kata per kata, dan dilarang mengklaim hal di luar bukti produk.
-- **CTA VO Natural & Bebas "Keranjang Kuning" (Wajib):** **Dilarang keras menyebut `"keranjang kuning"` di dalam naskah Voice Over.** Gunakan ajakan natural lintas platform seperti `"Cek detailnya di bawah ya!"`, `"Cek link produknya sekarang!"`, atau `"Lihat detail variannya sekarang!"`.
+- **CTA Kontekstual & Bebas "Keranjang Kuning" (Wajib):** **Dilarang keras menyebut `"keranjang kuning"` di dalam naskah Voice Over.** Sambungkan CTA ke masalah/manfaatnya (mis. `"Kalau di rumah masih pakai yang lama, mending intip yang ini di bawah."` atau `"Biar beberes nggak makan waktu lagi, cek variannya di bawah ya."`).
 - **Tepat 1 Versi Terbaik:** Jangan membuat beberapa alternatif VO secara otomatis kecuali diminta pengguna.
 - **Laju Bicara & Angka:** Target **`5,0` suku kata/detik** (rentang nyaman **`4,5–5,5`** sk/dtk; batas maksimal **`6,0`** sk/dtk), kepadatan segmen **`60%–105%`**. **Seluruh angka wajib ditulis dengan huruf/kata** (dilarang digit). Gunakan tanda baca (`…` atau titik) untuk jeda alami di blok salin — jangan menuliskan `[jeda]` di blok teks salin.
 - **Validasi Wajib via `_vo-timing.md`:** Tulis file internal `rapid-10s/_vo-timing.md` berisi `## Tabel Timing Dialog` dengan baris segmen berurutan `00:00` hingga `00:10` memakai **timestamp bilangan bulat** (segmen hening memakai `"[jeda]"`). Gabungan teks dialog baris non-`[jeda]` yang dipisahkan spasi **harus persis sama** dengan blok salin `**VOICE OVER — 10 DETIK**`. Jalankan:

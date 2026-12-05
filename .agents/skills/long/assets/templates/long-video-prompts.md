@@ -116,7 +116,7 @@ No sudden lighting or room jump, no product morphing or color shift, no missing 
 - [ ] Tidak ada tabel ringkasan terpisah; setiap panel tampil satu kali; urutan output tepat `1–8` dengan `## Voice Over` paling akhir.
 
 **Voice Over**
-- [ ] Hanya ada `1` versi VO terbaik `20` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, tanpa kata `"keranjang kuning"`, angka ditulis huruf/kata, tanpa klaim tak terverifikasi.
+- [ ] Hanya ada `1` versi VO terbaik `20` detik (atau dinyatakan tidak digunakan dengan alasan singkat), memakai hook non-brosur, kontras realita/dampak harian (bukan daftar fitur), CTA kontekstual bebas `"keranjang kuning"`, kalimat pendek `3–7` kata ramah TTS, angka huruf, tanpa klaim tak terverifikasi.
 - [ ] File internal `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 20` *(atau `N/A`)*.
 
 ---
@@ -126,7 +126,7 @@ No sudden lighting or room jump, no product morphing or color shift, no missing 
 **VOICE OVER — 20 DETIK**
 
 ```text
-<Tulis satu naskah VO 20 detik terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, tanpa kata "keranjang kuning", jeda dengan tanda baca>
+<Tulis satu naskah VO 20 detik terbaik lengkap dari awal sampai akhir — hook pengakuan/koreksi bukan tanya brosur, kontras realita + dampak harian bukan daftar fitur, CTA kontekstual tanpa "keranjang kuning", kalimat pendek 3–7 kata ramah TTS, angka ditulis huruf>
 ```
 
 - **Voice character:** <karakter suara yang direkomendasikan>

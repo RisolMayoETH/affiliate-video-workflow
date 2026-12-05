@@ -49,6 +49,15 @@ Panduan kapasitas kata untuk berbagai durasi panel variabel:
 - **Jangan Korbankan Kejelasan:** Jika satu adegan terasa terlalu padat, ringkas kata atau perpanjang durasi panel di storyboard alih-alih memaksa bicara cepat.
 - **Dilarang Menyebut "Keranjang Kuning" di VO:** Jangan pernah menulis atau mengucapkan frasa `"keranjang kuning"` di dalam naskah Voice Over. Gunakan ajakan natural seperti *"Cek detailnya di bawah ya!"*, *"Cek link produknya sekarang!"*, atau *"Lihat detail variannya sekarang!"*.
 
+### 4 Prinsip VO Nendang & Ramah TTS
+
+Agar VO tidak terdengar datar seperti membaca brosur, wajib terapkan 4 aturan berikut:
+
+1. **Anti-Hook Brosur Klise:** Hindari pertanyaan pembuka iklan yang langsung ketebak (*"Masih susah...?"*, *"Sering kesel...?"*, *"Halo guys..."*). Mulai dengan **pengakuan pribadi** (*"Baru ngeh, bagian bawah sini nggak kena sikat biasa."*), **skeptis jujur** (*"Jujur, awalnya aku kira ini gimmick doang."*), **koreksi tajam** (*"Jangan asal beli kalau belum lihat bagian ini."*), atau **bukti langsung**.
+2. **Kontras Ekspektasi vs Realita & Dampak Harian (Bukan Daftar Fitur):** Jangan membacakan daftar fitur seperti deskripsi toko (*"Bulunya kokoh, gampang dibilas, tinggal digantung"*). Ubah menjadi kontras atau dampak nyata di rumah (*"Kirain bulunya lembek, ternyata kenceng banget. Abis bilas tinggal gantung, lantai nggak becek lagi."*).
+3. **CTA Kontekstual (Memberi Alasan Klik Tanpa Klaim Palsu):** Sambungkan ajakan di akhir dengan masalah atau manfaatnya (mis. *"Kalau di rumah masih pakai yang lama, mending intip yang ini di bawah."* atau *"Biar beberes nggak makan waktu lagi, cek variannya di bawah ya."*). Tetap dilarang menyebut `"keranjang kuning"` maupun kelangkaan/diskon fiktif.
+4. **Kalimat Pendek Ramah TTS & Rekaman Manusia:** Pecah naskah menjadi kalimat pendek **`3–7` kata per kalimat** dengan titik/koma yang jelas agar intonasi TTS maupun rekaman suara manusia naik-turun alami, tidak datar seperti baca berita.
+
 ## 5. Format Baku `## Tabel Timing Dialog` & Urutan Timestamp
 
 Baik `03-storyboard/storyboard.md` maupun setiap `04-video/video-XX.md` **wajib** memuat heading persis `## Tabel Timing Dialog` diikuti tabel Markdown berikut agar dapat diverifikasi otomatis oleh `dialogue_timing.py`:

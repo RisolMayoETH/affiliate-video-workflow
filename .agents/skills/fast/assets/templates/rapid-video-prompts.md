@@ -83,7 +83,7 @@ No product morphing or color shift, no missing or invented parts, no logo distor
 - [ ] Urutan output tepat `1–8` dengan `## Voice Over` paling akhir.
 
 **Voice Over**
-- [ ] Hanya ada `1` versi VO terbaik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman yang natural, selaras 4 babak, tanpa mengulang teks layar kata per kata.
+- [ ] Hanya ada `1` versi VO terbaik (atau dinyatakan tidak digunakan dengan alasan singkat), memakai hook non-brosur, kontras realita/dampak harian (bukan daftar fitur), CTA kontekstual bebas `"keranjang kuning"`, dan kalimat pendek `3–7` kata ramah TTS.
 - [ ] Seluruh angka ditulis dengan huruf/kata (tanpa digit), tanpa kata `"keranjang kuning"`, dan tanpa klaim yang tidak terverifikasi.
 - [ ] File internal `_vo-timing.md` lolos validasi `dialogue_timing.py` *(atau `N/A` bila VO tidak digunakan)*.
 
@@ -94,7 +94,7 @@ No product morphing or color shift, no missing or invented parts, no logo distor
 **VOICE OVER — 10 DETIK**
 
 ```text
-<Tulis satu naskah VO terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, tanpa kata "keranjang kuning", jeda dengan tanda baca>
+<Tulis satu naskah VO terbaik lengkap dari awal sampai akhir — hook pengakuan/koreksi bukan tanya brosur, kontras realita + dampak harian bukan daftar fitur, CTA kontekstual tanpa "keranjang kuning", kalimat pendek 3–7 kata ramah TTS, angka ditulis huruf>
 ```
 
 - **Voice character:** <karakter suara yang direkomendasikan>
