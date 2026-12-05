@@ -9,7 +9,7 @@ Secara default, setiap kampanye menggunakan fondasi berikut kecuali jenis produk
 - **Format Narasi**: *POV hands-on review* (sudut pandang pemakai langsung menguji produk).
 - **Tampilan Presenter**: *Hands-only* (hanya tangan/lengan yang terlihat; tanpa wajah/pembicara di depan kamera).
 - **Audio Pembawa Acara**: Pengulas *off-camera* berbahasa Indonesia natural, ekspresif, meyakinkan, tanpa suara robot.
-- **Nada Visual**: Realistis komersial (*authentic home/lifestyle commercial*), pencahayaan alami yang bersih dan kontras yang menonjolkan detail produk—bukan ilustrasi kartun atau render plastik mengilap palsu.
+- **Nada Visual**: Realistis rumahan Indonesia (*authentic everyday Indonesian home phone-shot realism*), pencahayaan jendela siang atau lampu rumah biasa yang bersih dan menonjolkan detail produk—bukan iklan TV mewah, studio putih steril, apartemen mewah, atau render CGI mengilap palsu.
 - **Rasio & Orientasi**: Vertikal **9:16** untuk TikTok, Instagram Reels, dan Facebook Reels.
 
 ## 2. Kapan Harus Beradaptasi dari Default
@@ -29,17 +29,17 @@ Pilih 1 konsep utama di `marketing-strategy.md`:
 
 1. **Problem–Action–Payoff (Paling Andal untuk Produk Solusi)**: Buka dengan masalah nyata → uji langsung fitur utama → hasil bersih/rapi instan.
 2. **Myth-Busting / Stress Test**: Buka dengan keraguan pembeli ("Katanya gampang patah?") → langsung tekan/putar/tekuk di depan kamera.
-3. **Tactile Unboxing & Detail Showcase**: Cocok untuk elektronik & parfum — fokus pada kesan premium kemasan, bunyi klik, detail material, lalu pemakaian pertama.
+3. **Tactile Unboxing & Detail Showcase**: Cocok untuk elektronik & parfum — fokus pada kesan asli kemasan, bunyi klik, detail material, lalu pemakaian pertama di meja rumah biasa.
 4. **Daily Routine POV**: Produk masuk sebagai bagian natural dari rutinitas pagi/siang/malam pengguna di rumah.
 
 ## 4. Menentukan Lingkungan (Environment Reference)
 
-Lingkungan harus **meyakinkan bagi pembeli Indonesia**, bersih dari kekacauan visual (*visual clutter*), dan memiliki kontras warna yang memisahkan produk dari latar:
+Lingkungan harus **terlihat seperti rumah Indonesia pada umumnya** agar pembeli langsung percaya, bersih dari barang berserakan yang mengganggu fokus, dan memiliki kontras warna yang memisahkan produk dari latar. **Hindari studio putih steril, nampan marmer, apartemen mewah, atau suasana tempat komersial mahal.**
 
-- **Alat Rumah Tangga / Sapu Plafon**: Ruang tamu atau kamar rumah Indonesia yang terang alami, dinding putih gading/krem netral, sudut plafon gipsum/list kayu, atau atas AC split yang berdebu ringan. Hindari latar dinding berantakan penuh poster.
-- **Parfum**: Meja rias kayu hangat atau nakas minimalis dekat jendela dengan cahaya matahari pagi/sore (*golden hour*), cermin atau nampan batu travertine netral.
-- **Fashion**: Kamar minimalis dengan cermin berdiri (*full-length mirror*), lemari kayu terang, pencahayaan siang lembut dari samping jendela.
-- **Elektronik / TWS**: Meja kerja rapi (*wood/matte desk*) dengan laptop tertutup atau cangkir kopi di latar blur, atau suasana kafe/komuter tenang dengan kedalaman ruang (*shallow depth of field*).
+- **Alat Rumah Tangga / Sapu Plafon / Kamar Mandi**: Ruang tamu, dapur, teras, atau kamar mandi rumah Indonesia standar dengan dinding cat putih/krem polos, keramik lantai/dinding polos biasa, sudut plafon atau atas AC rumahan, dan cahaya siang jendela atau lampu ruangan biasa.
+- **Parfum / Skincare**: Meja rias kayu sederhana, meja belajar/kos, atau nakas kayu biasa dekat jendela dengan cahaya pagi/siang biasa yang alami.
+- **Fashion**: Kamar tidur atau kamar kos Indonesia biasa dengan dinding cat polos, lemari kayu/plastik standar, cermin dinding/berdiri biasa, dan cahaya siang lembut dari samping jendela.
+- **Elektronik / TWS**: Meja kerja kayu atau meja belajar rumahan biasa dengan barang sehari-hari secukupnya (mis. laptop tertutup atau gelas air di latar buram lembut), bukan ruang kerja mewah atau studio mahal.
 
 ## 5. Spesifikasi Kebutuhan Karakter / Tangan
 

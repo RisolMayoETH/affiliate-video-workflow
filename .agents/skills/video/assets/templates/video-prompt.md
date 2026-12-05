@@ -41,7 +41,7 @@ Strictly match the attached original product reference photo for exact product s
 <Specific camera techniques with marketing/narrative purpose — e.g., slow dolly pull-back, macro rack focus, tracking movement, action-based transition; intentional rhythm variation.>
 
 [LIGHTING & ATMOSPHERE]
-<Consistent natural directional daylight, realistic household textures, safe framing within center 20%-68% vertical zone.>
+<Consistent ordinary Indonesian home daylight and natural everyday textures (standard tiled/wooden surface, plain wall, authentic phone-shot realism, avoiding glossy luxury studio look), safe framing within center 20%-68% vertical zone.>
 
 [TRANSITIONS & ENDING FRAME]
 Opening: <immediate in-action start / match cut from previous clip>. Mid-clip cuts: <purposeful cuts between packed panels>. Closing: <exact ending pose and motion bridging cleanly into next clip or clean CTA hold>.

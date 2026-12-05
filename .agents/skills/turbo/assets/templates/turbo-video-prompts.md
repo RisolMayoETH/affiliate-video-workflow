@@ -1,147 +1,140 @@
-# Turbo Video Prompts & Assembly Guide (15s) — <Nama Produk>
+# Turbo Video Prompts, QC & Voice Over (15s) — <Nama Produk>
 
 - **Slug Kampanye:** `<slug-produk>`
-- **Mode:** `Turbo Affiliate Review v1.1` (`/turbo` — Sekali Jalan)
-- **Acuan Storyboard:** `turbo-15s/turbo-brief-and-storyboard.md` & **1 lembar gambar** `turbo-15s/upload-assets/storyboard-9panel.png`
+- **Mode:** `Turbo Affiliate Review v1.2` (`/turbo` — Sekali Jalan, `6–9` panel)
+- **Acuan Storyboard:** `turbo-15s/turbo-brief-and-storyboard.md` & **1 lembar gambar** `turbo-15s/upload-assets/storyboard-1sheet.png`
 - **Target Output Final:** `9:16` (`1080 × 1920 px`), tepat **`15` detik**
-- **Aturan Durasi Generator Video:** Seluruh prompt generasi di bawah wajib menggunakan **detik bilangan bulat tanpa koma/desimal** (`2`, `3`, `4`, `5`, `6`, `7`, `8`, `10`, atau `15` seconds).
+- **Aturan Generator Video:** Seluruh prompt memakai **detik bilangan bulat** tanpa koma/desimal, ringkas & tajam, tanpa prompt terpisah per panel.
 
 ---
 
-## Opsi 1 (Mode A — Utama Sekali Jalan): `1` Master Video Prompt Langsung `15` Seconds (`1×` Generasi)
+## 5. Master Prompt Video (15 Detik Sekali Jalan)
 
-> Gunakan opsi ini sebagai alur default untuk menghasilkan seluruh video **`15` detik (`0s–15s`) dalam 1 kali generasi** menggunakan generator video yang mendukung durasi `15` detik langsung (lampirkan referensi produk `Otoritas #1` bersama **1 lembar storyboard tunggal**).
+### Mode A (Utama Sekali Jalan — `1×` Generasi Langsung `15` Seconds)
 
 - **Durasi Generasi AI:** `15` seconds *(bilangan bulat tepat `15` detik sekali jalan)*
-- **Cakupan Storyboard:** Seluruh `PANEL 01–PANEL <N>` (`00:00.0–00:15.0`)
-- **Gambar Referensi Wajib:** `01-product-review/references/...` *(Otoritas #1)*, `turbo-15s/upload-assets/storyboard-9panel.png` *(acuan urutan & komposisi 1 lembar tunggal)*
+- **Gambar Referensi Wajib:** `01-product-review/references/...` *(Otoritas #1)*, `turbo-15s/upload-assets/storyboard-1sheet.png` *(1 lembar storyboard tunggal)*
 - **Copy-Ready Master Prompt (English):**
 ```text
-Duration: 15 seconds. Vertical 9:16 commercial affiliate video with dynamic smooth cuts.
-[PRODUCT IDENTITY LOCK]: Strictly match exact shape, proportions, colors, materials, textures, logos, and component count from the attached original product reference photo across every shot.
-[SUBJECT & ENVIRONMENT LOCK]: Consistent Indonesian adult hands/subject (natural sawo matang skin, clean short nails, neutral/consistent attire, no face shown), consistent setting and soft natural daylight throughout.
-[FIRST-FRAME ANCHOR (0s)]: <Exact visual state of product, hand/subject, camera angle, and setting at 0s>.
+Duration: 15 seconds. Vertical 9:16 authentic everyday Indonesian home affiliate video following a clear problem -> demo -> proof -> hero CTA flow.
 
-[MULTI-SHOT TIMELINE (0s-15s)]
-- Shot 1 (0s-1s, Hook / Visual Impact): ...
-- Shot 2 (1s-3s, Context & Reveal): ...
-- Shot 3 (3s-5s, Key Feature Proof): ...
-- Shot 4 (5s-7s, Material / Mechanism Demo): ...
-- Shot 5 (7s-9s, Secondary Feature & Macro Detail): ...
-- Shot 6 (9s-11s, Benefit / Result Payoff): ...
-- Shot 7 (11s-13s, Lifestyle / Real-Use Proof): ...
-- Shot 8 (13s-15s, Hero Closing & CTA Safe Space): ...
+[PRODUCT IDENTITY LOCK]:
+Strictly preserve the exact physical design, shape, proportions, colors, materials, textures, logo, and component count of the product from the attached original product reference photos across every shot.
 
-[CAMERA & TRANSITION STYLE]: Crisp purposeful commercial shots connected by clean match cuts and natural action transitions; smooth realistic hand/product physics with zero product morphing.
-[LAST-FRAME ANCHOR (15s)]: Clean centered hero framing in the 18%-68% upper-middle zone, keeping the bottom 28% completely uncluttered for CTA overlay.
-[NEGATIVE / AVOID]: No product morphing, no color shift, no missing or extra parts, no extra fingers, no human face, no arrows, no graphic lines, no burned-in text, no marketplace UI, no watermarks.
+[HAND & ENVIRONMENT LOCK]:
+Maintain continuity across all shots: the exact same Indonesian adult hand (sawo matang skin, clean natural nails, consistent casual home sleeve, no face), ONE ordinary everyday Indonesian home room (plain painted wall, standard ceramic tile or simple wooden table, soft natural window daylight — authentic phone-shot realism, NOT a luxury apartment or studio), and keep the product centered in the middle zone.
+
+[FIRST-FRAME ANCHOR (0s)]:
+<Exact visual state of product, hand, camera angle, and ordinary home setting at 0s.>
+
+[SHOT TIMELINE (0s–15s)]
+- Shot 1 (0s–2s, Hook): Immediate relatable action/problem hook ...
+- Shot 2 (2s–4s, Reveal): Product clearly shown in hand ...
+- Shot 3 (4s–8s, Core Demo): Simple, steady AI-friendly product demonstration ...
+- Shot 4 (8s–11s, Result Proof): Clear visual result in the same home setting ...
+- Shot 5 (11s–13s, Detail/Proof): Close-up texture/material proof ...
+- Final Shot (13s–15s, Hero + CTA): Clean, steady product hero showcase in the same ordinary home room held for 2 seconds, leaving the bottom 28% completely uncluttered for CTA overlay.
+
+[LAST-FRAME ANCHOR (15s)]:
+Clean centered hero framing in the 18%–68% upper-middle zone with uncluttered 28% bottom zone.
+
+[CAMERA & TRANSITION STYLE]
+Authentic handheld-steady phone-shot style combining close-ups, steady POV demo, and gentle push-in/tracking connected by clean cuts and natural action transitions.
+
+[AUDIO]
+Light, clean background music matched to the everyday home mood, crisp realistic product SFX synced to each action and cut, no audio clipping. No on-camera speaking, no lip-sync, no generated speech; leave clean audio space for an off-screen Indonesian voice-over added in editing.
+
+[NEGATIVE / AVOID]
+No product morphing or color shift, no missing or invented parts, no logo distortion, no extra fingers, no intricate unnatural finger gymnastics, no human face, no luxury studio or glossy CGI look, no arrows, no graphic lines, no burned-in text, no marketplace UI, no watermarks.
 ```
-- **Audio / SFX / VO Cue:** `<Karakter BGM + titik SFX sinkron 0s–15s + kutipan lengkap VO Bahasa Indonesia bila dipakai>`
 
 ---
 
-## Opsi 2 (Mode B — Alternatif Cadangan): Jika Generator Berbatas `≤ 10` Detik atau Ingin Trim NLE
+### Mode B (Cadangan — Segmentasi `2–3` Klip Bilangan Bulat `≤ 10` Detik)
 
-### Mode B1 — Segmentasi Multi-Shot Adaptif (`2–3` Klip Bilangan Bulat `≤ 10s`, Total `15` Seconds)
-- **Pola Segmentasi Cadangan:** `<mis. 3 Klip Simetris (5s + 5s + 5s = 15s) / 2 Klip (8s + 7s = 15s) / 2 Klip (10s + 5s = 15s)>`
-- **Alasan:** Dipakai jika generator target memiliki batas klip maksimal `5`–`10` detik. Baris pertama di dalam blok prompt **Klip 02** dan **Klip 03** **wajib diawali tepat dengan `"Continue the video."`** (jangan pada Klip 01).
+> Dipakai hanya bila generator video belum mendukung `15` detik sekaligus. Contoh pola: **`8s + 7s = 15s`**, **`10s + 5s = 15s`**, atau **`5s + 5s + 5s = 15s`**. Baris pertama **Klip 02** (dan **Klip 03**) **wajib diawali tepat dengan `"Continue the video."`**.
 
-#### Klip 01 — `<Babak Pembuka>` (`<X>` Seconds)
-- **Durasi Generasi AI:** `<X>` seconds *(bilangan bulat `≤ 10`)*
-- **Cakupan Storyboard:** `PANEL 01–PANEL <k>` (`00:00.0–00:0<X>.0`)
-- **Gambar Referensi Wajib:** `01-product-review/references/...` *(Otoritas #1)*, `turbo-15s/upload-assets/storyboard-9panel.png`
-- **Copy-Ready Prompt (English):**
+#### Klip 01 — `<Babak Pembuka>` (`<X>` Seconds, mis. `8`s)
+- **Gambar Referensi Wajib:** `01-product-review/references/...` *(Otoritas #1)*, `turbo-15s/upload-assets/storyboard-1sheet.png`
 ```text
-Duration: <X> seconds. Vertical 9:16 commercial affiliate video with dynamic smooth cuts.
-[PRODUCT IDENTITY LOCK]: ...
-[SUBJECT & ENVIRONMENT LOCK]: ...
-[FIRST-FRAME ANCHOR (0s)]: ...
-
-[MULTI-SHOT TIMELINE (0s-<X>s)]
-- Shot 1 (0s-1s): ...
-- Shot 2 (1s-<X>s): ...
-
-[CAMERA & TRANSITION STYLE]: ...
-[LAST-FRAME ANCHOR (<X>s)]: <Exact ending pose for seamless hand-off to Clip 02>.
-[NEGATIVE / AVOID]: No product morphing, no extra fingers, no human face, no arrows, no burned-in text, no watermarks.
+Duration: <X> seconds. Vertical 9:16 authentic everyday Indonesian home affiliate video (Part 1).
+[PRODUCT IDENTITY LOCK]: Strictly match exact shape, proportions, colors, materials, textures, logo, and component count from the attached original product reference photo across every shot.
+[HAND & ENVIRONMENT LOCK]: Consistent Indonesian adult hand (casual home sleeve, no face), ONE ordinary everyday Indonesian home room, natural window daylight, product centered.
+[FIRST-FRAME ANCHOR (0s)]: <Exact starting state at 0s.>
+[SHOT TIMELINE (0s–<X>s)]
+- Shot 1 (0s–2s, Hook): ...
+- Shot 2 (2s–<X>s, Reveal & Demo): ...
+[LAST-FRAME ANCHOR (<X>s)]: <Exact ending pose for seamless hand-off to Clip 02.>
+[AUDIO]: Light everyday home BGM + crisp product SFX; no on-camera speaking, no lip-sync, no generated speech; leave clean space for off-screen VO.
+[NEGATIVE / AVOID]: No product morphing, no extra fingers, no human face, no luxury studio look, no burned-in text, no watermarks.
 ```
-- **Audio / SFX / VO Cue:** `<BGM + SFX + kutipan VO segmen Klip 01>`
 
-#### Klip 02 — `<Babak Lanjutan>` (`<Y>` Seconds)
-- **Durasi Generasi AI:** `<Y>` seconds *(bilangan bulat `≤ 10`)*
-- **Cakupan Storyboard:** `PANEL <k+1>–PANEL <m>` (`00:0<X>.0–00:<X+Y>.0`)
-- **Gambar Referensi Wajib:** `01-product-review/references/...` *(Otoritas #1)*, frame terakhir Klip 01, `turbo-15s/upload-assets/storyboard-9panel.png`
-- **Copy-Ready Prompt (English):**
+#### Klip 02 — `<Babak Lanjutan>` (`<Y>` Seconds, mis. `7`s)
+- **Gambar Referensi Wajib:** `01-product-review/references/...` *(Otoritas #1)*, **frame terakhir Klip 01**, `turbo-15s/upload-assets/storyboard-1sheet.png`
 ```text
 Continue the video.
-Duration: <Y> seconds. Vertical 9:16 commercial affiliate video continuing seamlessly from Clip 01.
-[PRODUCT IDENTITY LOCK]: ...
-[SUBJECT & ENVIRONMENT LOCK]: Exact same hand/subject, attire, setting, and lighting as Clip 01.
-[FIRST-FRAME ANCHOR (0s)]: Match the exact ending state of Clip 01 before transitioning cleanly into the next action.
-
-[MULTI-SHOT TIMELINE (0s-<Y>s)]
-- Shot 1 (0s-2s): ...
-- Shot 2 (2s-<Y>s): ...
-
-[CAMERA & TRANSITION STYLE]: ...
-[LAST-FRAME ANCHOR (<Y>s)]: <Exact ending hero or hand-off pose>.
-[NEGATIVE / AVOID]: No sudden lighting jump, no product morphing, no extra fingers, no human face, no arrows, no burned-in text, no watermarks.
+Duration: <Y> seconds. Vertical 9:16 authentic everyday Indonesian home affiliate video continuing seamlessly from Clip 01.
+[PRODUCT IDENTITY LOCK]: Strictly match exact shape, proportions, colors, materials, textures, logo, and component count from Clip 01 and original product references.
+[HAND & ENVIRONMENT LOCK]: Exact same Indonesian adult hand, casual home sleeve, ordinary home room, and natural window daylight as Clip 01.
+[FIRST-FRAME ANCHOR (0s)]: Match the exact ending pose, angle, lighting, and product position of Clip 01.
+[SHOT TIMELINE (0s–<Y>s)]
+- Shot 1 (0s–3s, Result/Detail): ...
+- Final Shot (3s–<Y>s, Hero + CTA): Steady product showcase in the same room, leaving the bottom 28% completely uncluttered for CTA.
+[LAST-FRAME ANCHOR (<Y>s)]: Clean centered hero framing with uncluttered bottom 28%.
+[AUDIO]: Continue the same light BGM + realistic product SFX; no on-camera speaking, no lip-sync, no generated speech; leave clean space for off-screen VO.
+[NEGATIVE / AVOID]: No sudden lighting jump, no product morphing, no extra fingers, no human face, no luxury studio look, no burned-in text, no watermarks.
 ```
-- **Audio / SFX / VO Cue:** `<SFX + kutipan VO segmen Klip 02>`
 
-*(Tambahkan `#### Klip 03` dengan awalan `"Continue the video."` bila memakai pola `3` klip seperti `5+5+5` atau `4+6+5`. Total Klip 01 + 02 [+ 03] wajib tepat **`15` seconds**.)*
-
----
-
-### Mode B2 — Prompt Individual per Panel (`Generasi Bilangan Bulat 2–4s → Trim Editing ke 15.0 Detik`)
-> Dipakai jika ingin kontrol ritme super-presisi per beat di editor (*surgical NLE editing*). Generate tiap panel dengan durasi bilangan bulat (`2`, `3`, atau `4` seconds) lalu *trim* pada puncak aksi sesuai timestamp storyboard.
-
-#### Prompt Panel 01 — `<Judul / Fungsi Panel 01>`
-- **Durasi Generasi AI:** `2` seconds *(atau `3` / `4` seconds)*
-- **Target Trim Storyboard:** `1.2` detik (`00:00.0–00:01.2`)
-- **Gambar Referensi Wajib:** `01-product-review/references/...` *(Otoritas #1)*
-- **Copy-Ready Prompt (English):**
-```text
-Duration: 2 seconds. Vertical 9:16 commercial product video.
-[PRODUCT IDENTITY LOCK]: Strictly match exact shape, proportions, colors, materials, textures, logos, and component count from the attached original product reference photo.
-[COMPOSITION & CAMERA]: <Shot type, camera angle, and camera movement matching PANEL 01>.
-[SUBJECT ACTION]: <Exact realistic physical motion within 0s-2s for clean trim>.
-[LIGHTING & ENVIRONMENT]: <Consistent natural lighting and clean setting>.
-[NEGATIVE / AVOID]: No product deformation, no extra fingers, no human face, no arrows, no burned-in text, no watermarks.
-```
-- **Audio / SFX Cue (Editing):** `<SFX / beat sinkron pada 00:00.0–00:01.2>`
-
-*(Ulangi blok `Prompt Panel 02` s.d. `Prompt Panel <N>` dengan durasi generasi bilangan bulat masing-masing.)*
+*(Tambahkan `#### Klip 03` dengan awalan `"Continue the video."` bila memakai pola `3` klip seperti `5+5+5`.)*
 
 ---
 
-## Opsi VO Bahasa Indonesia & Tabel Timing Dialog *(Hapus Jika Video Tanpa VO)*
+## 6. Editing & Final Assembly
 
-- **Naskah Lengkap VO (`60–68` suku kata, angka dieja kata):**
-  `"<Tuliskan naskah VO utuh 15 detik yang natural lisan>"`
-
-## Tabel Timing Dialog
-
-| Segmen | Timestamp | Durasi (dtk) | Dialog (VO) | Suku kata | Estimasi (dtk) | Status | Catatan Intonasi |
-|---|---|---|---|---|---|---|---|
-| Fase 1 (0–5s) | 00:00.0–00:05.0 | 5.0 | "..." | 0 | 0.00 | OK | Santai, memancing rasa ingin tahu |
-| Fase 2 (5–10s) | 00:05.0–00:10.0 | 5.0 | "..." | 0 | 0.00 | OK | Jelas, informatif saat demo |
-| Fase 3 (10–15s) | 00:10.0–00:15.0 | 5.0 | "..." | 0 | 0.00 | OK | Hangat, ajakan natural |
-
-> Validasi otomatis tabel di atas dengan:
-> `python .agents/skills/shared/scripts/dialogue_timing.py ./campaigns/<slug-produk>/turbo-15s/turbo-video-prompts.md --max-duration 15`
-
----
-
-## Panduan Editing & Final Assembly (`1080 × 1920`, Tepat `15` Detik)
-
-1. **Susunan Timeline (`CapCut` / NLE):**
-   - **Jalur Mode A (`1` klip `15s` — Sekali Jalan):** Impor 1 klip video `15` detik hasil generasi, verifikasi durasi pas **`15.0` detik** (`00:00.0–00:15.0`) tanpa frame hitam/jeda, lalu lanjutkan ke audio & teks overlay.
-   - **Jalur Mode B1 (`2–3` klip `≤ 10s`):** Impor Klip `01`..`02/03` berurutan, rapikan sambungan tepat di *frame anchor* hingga total tepat `15.0` detik.
-   - **Jalur Mode B2 (per panel):** Susun klip `Panel 01`..`<N>` dan *trim* pada puncak aksi sesuai timestamp storyboard hingga total tepat `15.0` detik.
+1. **Susun Timeline (`CapCut` / NLE):**
+   - **Jalur Mode A (`1` klip `15s`):** Impor klip `15` detik, pastikan durasi tepat **`15` detik** (`00:00–00:15`) tanpa frame hitam/jeda (jika sedikit berlebih, trim hanya di bagian akhir).
+   - **Jalur Mode B (`2–3` klip `≤ 10s`):** Susun Klip `01`..`02/03` berurutan hingga total tepat **`15` detik**.
 2. **Pengaturan Ekspor:** Rasio **`9:16`**, resolusi **`1080 × 1920 px`**, *frame rate* konsisten (`30 fps` atau `60 fps`).
-3. **Mixing Audio (BGM + SFX + VO Opsional):**
-   - BGM di `-18 dB` s.d. `-16 dB` (turunkan ke `-22 dB` saat VO masuk), SFX aksi di `-10 dB`, VO di `-6 dB`, total puncak audio `< -1.0 dB` (bebas *clipping*).
-4. **Penempatan Text Overlay & CTA Zona Aman:**
-   - Hindari area UI platform: atas `14%`, kanan `16%`, bawah `28%`.
-   - Teks ringkas manfaat di zona `20%–32%` atas dan CTA jujur di zona `60%–70%` tengah-bawah pada detik penutup (`00:13.1–00:15.0`), tanpa klaim kelangkaan/diskon palsu.
+3. **Sinkronisasi Audio, SFX & Voice Over (`## Voice Over`):**
+   - Tambahkan BGM ringan rumahan dan selaraskan SFX nyata pada titik aksi/cut.
+   - Tempatkan rekaman/TTS VO dari `## Voice Over` tepat pada rentang waktu segmen di `_vo-timing.md` (mis. `00:00–00:05`, `00:05–00:11`, `00:11–00:15`); atur VO di **`-6 dBFS`** dan turunkan BGM ke **`-22 dBFS`**. *(Lewati bila VO tidak digunakan.)*
+4. **Penempatan Text Overlay & CTA (Maks. `2–3` Pergantian):** Teks manfaat singkat di zona `20%–32%` atau `60%–70%` dan CTA jujur di atas zona `28%` bawah layar (`"Cek di keranjang kuning!"` / `"Cek link di bio!"`).
+
+---
+
+## 7. Quality Control Checklist
+
+**Duration & Prompt**
+- [ ] Total durasi storyboard utama tepat `15` detik (`00:00–00:15`, penjumlahan: `<... = 15>` detik) dengan `6–9` panel memakai bilangan bulat (`≥ 1` detik).
+- [ ] Mode A menyediakan `1` Master Prompt `15` seconds ringkas/tajam, dan Mode B (`2–3` klip `≤ 10s`) diawali `"Continue the video."` di Klip `02+` tanpa prompt per panel.
+
+**Storytelling, Realism & Pacing**
+- [ ] Hook langsung masuk ke masalah/aksi di `00:00–00:02`, Demo utama utuh `≥ 3` detik ramah-AI, dan Hero + CTA penutup ditahan `≥ 2` detik.
+- [ ] Latar memakai rumah Indonesia biasa (kesan rekam HP natural, bukan studio mewah) dan pergantian teks overlay maksimal `2–3` kali.
+
+**Visual & Continuity**
+- [ ] Produk 100% konsisten dengan referensi asli, tanpa deformasi, dan storyboard disusun dalam `1` lembar tunggal.
+
+**Audio & Output**
+- [ ] Musik sesuai suasana rumahan, SFX nyata tersinkronisasi, bebas *audio clipping*; tidak ada tabel ringkasan terpisah; setiap panel tampil satu kali; urutan output tepat `1–8` dengan `## Voice Over` paling akhir.
+
+**Voice Over**
+- [ ] Hanya ada `1` versi VO terbaik `15` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, angka ditulis huruf/kata, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 15` *(atau `N/A`)*.
+
+---
+
+## 8. Voice Over
+
+**VOICE OVER — 15 DETIK**
+
+```text
+<Tulis satu naskah VO 15 detik terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, jeda dengan tanda baca>
+```
+
+- **Voice character:** <karakter suara yang direkomendasikan>
+- **Gender:** <pilihan gender suara bila relevan>
+- **Delivery:** <gaya penyampaian dari hook hingga CTA>
+- **Tone:** <emosi dan intonasi>
+- **Speaking rate:** ± 5 suku kata/detik (`<N>` suku kata dalam 15 detik; `dialogue_timing.py`: LOLOS)
+
+*(Jika HCE menilai VO tidak diperlukan, ganti blok di atas dengan `**VOICE OVER — TIDAK DIGUNAKAN**` dan 1–2 kalimat alasan singkat.)*

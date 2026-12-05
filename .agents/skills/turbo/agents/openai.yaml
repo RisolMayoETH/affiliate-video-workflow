@@ -1,8 +1,8 @@
 interface:
   display_name: "Turbo Affiliate Review (15s)"
-  short_description: "Video affiliate 15 dtk sekali jalan: 1 lembar storyboard & 1 klip 15s (+ opsi cadangan)"
+  short_description: "Video affiliate 15 dtk sekali jalan: latar rumah biasa, 1 lembar & VO siap salin"
   brand_color: "#EA580C"
-  default_prompt: "Aktifkan mode Turbo Affiliate Review (/turbo) untuk produk ini: analisis produk, storyboard presisi tepat 15 detik dalam 1 lembar tunggal (default 8-10 panel adaptif, ideal 9 panel grid 3x3), prompt video dual-mode bilangan bulat (Mode A utama: 1 Master Prompt langsung 15 detik sekali jalan; Mode B cadangan: segmentasi <=10s dan per panel), panduan editing 9:16, dan quality control."
+  default_prompt: "Aktifkan mode Turbo Affiliate Review (/turbo) untuk produk ini: susun output ringkas tanpa pengulangan dengan storyboard utama tampil sekali dalam 1 lembar (6-9 panel bilangan bulat tepat 15 detik, latar rumah Indonesia biasa, aksi ramah-AI), Mode A 1 Master Prompt langsung 15 detik + Mode B cadangan 2-3 klip <=10s, panduan editing 9:16, quality control, dan bagian Voice Over 15 detik siap salin di paling akhir."
 
 policy:
   allow_implicit_invocation: true

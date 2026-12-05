@@ -22,7 +22,7 @@
 **Copy-Ready Prompt (English):**
 ```text
 [PRODUCT IDENTITY LOCK: exact shape, colors, textures, materials, proportions, and details matching the attached original product reference photo.]
-Commercial 9:16 vertical hero photography of <product> in <natural Indonesian home/lifestyle setting>. Clean composition centered in the 20%-68% vertical safe zone. Soft directional daylight, crisp realistic textures, shallow depth of field, authentic commercial look, no text overlay, no watermark.
+Commercial 9:16 vertical hero photography of <product> in an ordinary everyday Indonesian home setting (plain painted wall, standard ceramic tile or simple wooden table, authentic natural phone-shot realism, not a luxury studio or glossy CGI). Clean composition centered in the 20%-68% vertical safe zone. Soft natural window daylight, crisp realistic textures, shallow depth of field, no text overlay, no watermark.
 Negative / Avoid: altered product shape, wrong color, deformed mechanism, extra parts, floating text, watermark, logo distortion, plastic CGI look, human face.
 ```
 
@@ -68,6 +68,6 @@ Negative / Avoid: extra fingers, deformed hand, floating grip, face visible, wro
 **Copy-Ready Prompt (English):**
 ```text
 [PRODUCT IDENTITY LOCK: exact match to original product reference.]
-Vertical 9:16 realistic Indonesian home environment shot showing <product> ready for use in context. Warm natural daylight, uncluttered background, realistic household textures, 9:16 vertical safe framing.
+Vertical 9:16 realistic everyday Indonesian home shot showing <product> ready for use in context (ordinary wooden table or standard tiled corner, plain painted wall, authentic phone-shot feel, not a luxury studio). Warm natural daylight, uncluttered background, realistic household textures, 9:16 vertical safe framing.
 Negative / Avoid: cluttered background, surreal lighting, altered product geometry, text, watermark, human face.
 ```

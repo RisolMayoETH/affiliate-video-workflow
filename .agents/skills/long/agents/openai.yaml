@@ -1,0 +1,11 @@
+interface:
+  display_name: "Long Affiliate Review (20s)"
+  short_description: "Video affiliate 20 dtk (2x10s), latar rumah biasa & VO siap salin"
+  brand_color: "#0F766E"
+  default_prompt: "Aktifkan mode Long Affiliate Review (/long) untuk produk ini: susun output ringkas tanpa pengulangan dengan storyboard utama 6-8 panel bilangan bulat tepat 20 detik dalam 1 lembar (latar rumah Indonesia biasa, aksi ramah-AI), 2 master prompt video masing-masing 10 detik (Klip 2 diawali Continue the video.), panduan assembly 9:16, quality control, dan bagian Voice Over 20 detik siap salin di paling akhir."
+
+policy:
+  allow_implicit_invocation: true
+  products:
+    - "CHAT"
+    - "CODEX"

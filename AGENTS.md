@@ -3,8 +3,8 @@
 Proyek ini menggabungkan dua skill AI spesialis dalam satu alur kerja kolaboratif yang otonom:
 
 1. **Affiliate Video Director (AVD — Primary Workflow Controller):**
-   - Skill: `.agents/skills/review/SKILL.md`, `.agents/skills/storyboard/SKILL.md`, `.agents/skills/video/SKILL.md`, `.agents/skills/fast/SKILL.md`, `.agents/skills/turbo/SKILL.md`
-   - Mengendalikan struktur kampanye (`./campaigns/<slug>/`), audit visual referensi asli, *creative direction*, storyboard adaptif `9:16` (`≤ 40` dtk), koreografi kamera, demonstrasi fisik, prompt gambar & video AI (`≤ 10` dtk/klip, **wajib detik bilangan bulat tanpa koma/desimal**), mode cepat `10` detik (`/fast`) dan mode turbo `15` detik (`/turbo`), serta paket publikasi akhir.
+   - Skill: `.agents/skills/review/SKILL.md`, `.agents/skills/storyboard/SKILL.md`, `.agents/skills/video/SKILL.md`, `.agents/skills/fast/SKILL.md`, `.agents/skills/turbo/SKILL.md`, `.agents/skills/long/SKILL.md`
+   - Mengendalikan struktur kampanye (`./campaigns/<slug>/`), audit visual referensi asli, *creative direction* berlatar rumah Indonesia biasa, storyboard adaptif `9:16` (`≤ 40` dtk), koreografi kamera, demonstrasi fisik ramah-AI, prompt gambar & video AI (`≤ 10` dtk/klip, **wajib detik bilangan bulat tanpa koma/desimal**), mode cepat `10` detik (`/fast`), mode turbo `15` detik (`/turbo`), mode panjang `20` detik (`/long`), serta paket publikasi akhir.
 
 2. **Human Copywriting Engine (HCE — Marketing Intelligence & Copywriting Specialist):**
    - Skill: `.agents/skills/human-copywriting-engine/SKILL.md` (didukung repositori lokal `./human-copywriting-engine/`)
@@ -27,8 +27,9 @@ Proyek ini menggabungkan dua skill AI spesialis dalam satu alur kerja kolaborati
 
 3. **Kemandirian Kedua Skill & Mode Cepat Tetap Utuh:**
    - Perintah AVD (`/review`, `/storyboard`, `/video`) tetap berjalan sebagaimana mestinya bila dipanggil per tahap.
-   - Mode **Rapid Affiliate Review (`/fast`)** berjalan opsional untuk menghasilkan paket video cepat berdurasi tepat `10` detik dengan varian `clear`/`hype` (otomatis bila tidak disebut) dan `1` master prompt video `10` detik di `./campaigns/<slug>/rapid-10s/` tanpa mengubah atau merusak alur utama maupun berkas kampanye standar.
-   - Mode **Turbo Affiliate Review (`/turbo`)** berjalan opsional untuk menghasilkan paket video berdurasi tepat `15` detik **sekali jalan** (`1` lembar storyboard tunggal + `1` master prompt video langsung `15` detik, dengan opsi cadangan segmentasi `≤ 10` dtk/klip atau per panel bila generator terbatas) di `./campaigns/<slug>/turbo-15s/` tanpa mengubah atau merusak alur utama, `/fast`, maupun berkas kampanye standar.
+   - Mode **Rapid Affiliate Review (`/fast`)** berjalan opsional untuk menghasilkan paket video cepat berdurasi tepat `10` detik dengan fokus jelas (`4–6` panel, latar rumah Indonesia biasa, `1` master prompt video `10` detik, output ringkas `1–8` + VO `10` detik siap salin) di `./campaigns/<slug>/rapid-10s/` tanpa mengubah atau merusak alur utama maupun berkas kampanye standar.
+   - Mode **Turbo Affiliate Review (`/turbo`)** berjalan opsional untuk menghasilkan paket video berdurasi tepat `15` detik **sekali jalan** (`1` lembar storyboard tunggal `6–9` panel + `1` master prompt video langsung `15` detik dengan opsi cadangan `2–3` klip `≤ 10` dtk/klip, latar rumah Indonesia biasa, output ringkas `1–8` + VO `15` detik siap salin) di `./campaigns/<slug>/turbo-15s/` tanpa mengubah atau merusak alur utama, `/fast`, `/long`, maupun berkas kampanye standar.
+   - Mode **Long Affiliate Review (`/long`)** berjalan opsional untuk menghasilkan paket video berdurasi tepat `20` detik dari **`2` klip video `10` detik (`10s + 10s = 20s`)** (`6–8` panel dalam `1` lembar storyboard tunggal, latar rumah Indonesia biasa, output ringkas `1–8` + VO `20` detik siap salin) di `./campaigns/<slug>/long-20s/` tanpa mengubah atau merusak alur utama, `/fast`, `/turbo`, maupun berkas kampanye standar.
    - Skill HCE (`/human-copywriting-engine` dan `/belajar` di `human-copywriting-engine/.agents/skills/belajar/SKILL.md`) tetap dapat dipanggil mandiri tanpa tergantung AVD.
 
 4. **Integritas Data & Penanganan Kesalahan:**

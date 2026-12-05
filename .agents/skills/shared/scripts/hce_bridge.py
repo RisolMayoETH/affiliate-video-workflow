@@ -478,15 +478,15 @@ def normalize_product_input(
 
 def _default_environment_for_category(hce_cat: str) -> str:
     env_map = {
-        "kitchen": "Meja dapur rumah Indonesia yang bersih dan terang alami dekat jendela, talenan kayu netral, bahan bumbu segar tertata rapi tanpa kekacauan latar.",
-        "household": "Sudut ruangan atau kamar mandi rumah Indonesia berdinding keramik/cat krem terang, pencahayaan siang alami lembut, latar rapi bebas barang menumpuk.",
-        "beauty_personal_care": "Meja rias batu krem terang dekat jendela ber-cahaya pagi lembut, latar minimalis bersih tanpa filter berlebihan.",
-        "fashion": "Sudut kamar minimalis berlatar cermin berdiri dan dinding krem hangat dengan pencahayaan siang lembut dari samping.",
-        "electronics": "Meja kerja kayu matte rapi dengan pencahayaan kamar natural lembut tanpa kabel berserakan.",
+        "kitchen": "Meja dapur keramik atau meja kayu rumah Indonesia biasa yang bersih dan terang dari cahaya jendela siang, talenan kayu standar dan bahan bumbu harian tertata wajar tanpa latar mewah.",
+        "household": "Sudut ruangan atau kamar mandi rumah Indonesia biasa berdinding cat polos/keramik standar yang bersih, pencahayaan siang alami atau lampu rumah biasa, latar rapi bebas barang menumpuk.",
+        "beauty_personal_care": "Meja kayu kamar tidur atau meja kos Indonesia sederhana dekat jendela dengan cahaya pagi biasa, latar dinding cat polos bersih tanpa nuansa studio mewah.",
+        "fashion": "Sudut kamar tidur atau kamar kos Indonesia biasa dengan cermin kamar dan dinding cat polos krem/putih, pencahayaan siang biasa dari samping jendela.",
+        "electronics": "Meja kayu kerja atau meja belajar rumah Indonesia biasa yang rapi dengan pencahayaan kamar natural tanpa kabel berserakan dan tanpa nuansa studio mahal.",
     }
     return env_map.get(
         hce_cat,
-        "Meja atau sudut rumah Indonesia terang alami dekat jendela, latar bersih netral dengan kedalaman ruang tipis.",
+        "Meja kayu atau sudut rumah Indonesia biasa yang terang alami dekat jendela, latar dinding polos bersih tanpa kesan studio mewah.",
     )
 
 

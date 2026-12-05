@@ -1,19 +1,19 @@
 # Turbo Affiliate Review (15 Detik) — <Nama Produk>
 
 - **Slug Kampanye:** `<slug-produk>`
-- **Mode:** `Turbo Affiliate Review v1.1` (`/turbo` — Sekali Jalan)
-- **Total Durasi Final:** `15.0` detik (`00:00.0–00:15.0`, wajib tepat `15` detik)
-- **Jumlah Panel:** `<N>` panel *(adaptif dalam 1 lembar tunggal: ideal `9` panel grid `3×3`; min. rekomendasi `8` panel `2×4`; maks. 1 lembar `10` panel `5×2`)*
-- **Strategi Video Utama (Mode A):** `1 Klip Langsung 15 Seconds (Sekali Jalan)` *(+ opsi cadangan Mode B untuk generator `≤ 10s` / trim NLE)*
-- **Tata Letak Storyboard:** `1 Lembar Tunggal` (`<mis. Grid 3×3 / 2×4 / 5×2>`, `turbo-15s/upload-assets/storyboard-9panel.png`)
-- **Rasio & Resolusi Target:** `9:16` (`1080 × 1920 px`)
+- **Mode:** `Turbo Affiliate Review v1.2` (`/turbo` — Sekali Jalan)
+- **Total Durasi Final:** `15` detik (`00:00–00:15`, wajib tepat `15` detik dengan **bilangan bulat**)
+- **Jumlah Panel:** `<N>` panel *(`6–9` panel dalam `1` lembar tunggal: `2×3` untuk `6`, `2×4` untuk `7–8`, `3×3` untuk `9`)*
+- **Rasio & Resolusi Target:** `9:16` (`1080 × 1920`)
 - **Referensi Sumber (Otoritas #1):** `01-product-review/references/...`
 
 ---
 
-## 1. Analisis Produk & Konsep Kreatif (9 Poin Wajib)
+## 1. Analisis Produk & Selling Point
 
-| Aspek Analisis | Hasil Analisis & Status Fakta (`[TERVERIFIKASI]` / `[ASUMSI]` / `[PERLU DICEK]`) |
+> *1 kalimat ringkas per sel disertai status fakta (`[TERVERIFIKASI]` / `[ASUMSI]` / `[PERLU DICEK]`).*
+
+| Aspek Analisis | Hasil Analisis & Status Fakta |
 |---|---|
 | **1. Kategori Produk** | ... |
 | **2. Fungsi Utama** | ... |
@@ -25,82 +25,43 @@
 | **8. Potensi Demonstrasi** | ... |
 | **9. Selling Point Terkuat** | ... |
 
-### Konsep Kreatif, Strategi Sekali Jalan & Kunci Konsistensi
-- **Konsep 15 Detik:** `<Hook → Problem/Context → Product Reveal → Demo Inti → Detail Makro → Benefit/Lifestyle Proof → Closing/CTA>`
-- **Alasan Pemilihan Alur `1` Lembar & `1× 15` Seconds:** `<Jelaskan mengapa susunan panel tunggal (mis. 9 panel 3×3) dan 1 generasi video 15 detik efektif merangkai aksi dari hook hingga CTA tanpa jeda canggung>`
-- **Visual & Product Identity Lock:** `<Bentuk, proporsi, warna, material, tekstur, logo, jumlah komponen, detail desain dari Otoritas #1>`
-- **Hand / Subject & Environment Lock:** `<Spesifikasi tangan/subjek/pakaian konsisten tanpa wajah & latar ruangan/cahaya konsisten>`
-- **Arahan Audio, BGM & VO Opsional:** `<Karakter musik latar + titik SFX sinkron gerakan + naskah VO Bahasa Indonesia opsional 60–68 suku kata dengan angka dieja kata>`
-- **Rencana Teks Overlay & CTA (Bebas Klaim Palsu):** `<Teks overlay singkat zona aman + CTA akhir jujur sesuai platform>`
+---
+
+## 2. Konsep Video
+
+- **Selling Point Utama:** `<1 keunggulan utama yang paling jelas dibuktikan dalam 15 detik>`
+- **Alur 15 Detik:** `Hook Masalah/Aksi (1–2 dtk) → Produk Masuk → Demo Utama (≥ 3 dtk utuh) → Detail/Bukti Hasil → Hero Rumahan + CTA (≥ 2 dtk ditahan)`
+- **Product Identity Lock:** `<Bentuk, proporsi, warna, material, tekstur, logo, jumlah komponen dari Otoritas #1>`
+- **Continuity Anchors (Rumah Indonesia Biasa):** `<Tangan/lengan baju rumahan yang sama, satu ruangan rumah Indonesia biasa (dinding cat polos, meja kayu/keramik standar), cahaya jendela siang/lampu rumah biasa, produk selalu di zona tengah layar>`
+- **Arahan BGM & SFX:** `<Musik latar ringan + SFX nyata sinkron gerakan; tanpa naskah VO di bagian ini>`
+- **Rencana Overlay & CTA (Maks. `2–3` Pergantian):** `<Teks manfaat utama di zona aman + CTA akhir jujur sesuai platform>`
 
 ---
 
-## 2. Tabel Ringkasan Timeline & Fase Alur (Wajib Tepat `15.0` Detik)
+## 3. Storyboard Utama
 
-| Panel | Fase Alur (`0s–15s`) | Fungsi Alur | Timestamp | Durasi (dtk) | Jenis Shot & Gerakan | Tujuan Pemasaran |
-|---|---|---|---|---|---|---|
-| `PANEL 01` | `Babak 1 (0–5s)` | Hook | `00:00.0–00:01.2` | `1.2` | ... | ... |
-| `PANEL 02` | `Babak 1 (0–5s)` | Context / Reveal | `00:01.2–00:02.6` | `1.4` | ... | ... |
-| `...` | `...` | ... | `...` | `...` | ... | ... |
-| **TOTAL** | **`1×` Video `15s` Sekali Jalan** | — | **`00:00.0–00:15.0`** | **`15.0`** | — | — |
+> *Tampilkan setiap panel **1 kali saja** (`6–9` panel) dengan detik bilangan bulat (`≥ 1` dtk), aksi sederhana ramah-AI, Demo utama `≥ 3` dtk, Hero + CTA `≥ 2` dtk, total tepat `15` dtk.*
 
----
+**PANEL 01 · `00:00–00:02` · 2 dtk · Hook**
+- **Visual:** `<Langsung aksi/masalah di rumah Indonesia biasa, produk/objek di zona tengah layar>`
+- **Kamera:** `<Sudut kamera>` • `<Gerakan kamera sederhana>` • **Cahaya:** `<Cahaya jendela/lampu rumah biasa>`
+- **Aksi:** `<Gerakan tangan/produk sederhana ramah-AI>` • **Transisi:** `<Transisi ke panel berikutnya>`
+- **Tujuan:** `<Tujuan pemasaran panel ini>` • **SFX:** `<Musik/SFX nyata tersinkronisasi>`
 
-## 3. Storyboard Rinci (12 Field Wajib per Panel)
-
-### PANEL 01
-- **Timestamp:** `00:00.0–00:01.2`
-- **Duration:** `1.2` detik
-- **Scene:** ...
-- **Visual:** ...
-- **Camera angle:** ...
-- **Camera movement:** ...
-- **Action:** ...
-- **Lighting:** ...
-- **Transition:** ...
-- **Objective:** ...
-- **Audio / SFX:** ...
-
-*(Ulangi blok `PANEL 02` s.d. `PANEL <N>` dengan ke-12 field di atas hingga total durasi tepat `15.0` detik.)*
+*(Ulangi blok ringkas di atas untuk `PANEL 02` s.d. `PANEL <N>` hingga total tepat `15` detik — tanpa tabel ringkasan babak & durasi terpisah dan tanpa pengulangan detail.)*
 
 ---
 
-## 4. Prompt Gambar Storyboard Tunggal (`1` Lembar Sekali Jalan — Siap-Salin)
+## 4. Prompt Gambar Storyboard
 
-> Catatan tata letak: gunakan **1 lembar tunggal** agar pembuatan aset dan video cukup sekali jalan (`3×3` untuk 9 panel ideal, `2×4`/`4×2` untuk 8 panel, atau `5×2` untuk 10 panel). Hanya bagi menjadi `2` lembar apabila pengguna meminta eksplisit `11–15` panel.
+> Tata letak **1 lembar tunggal**: **`2×3`** (`6` panel), **`2×4`** (`7–8` panel), atau **`3×3`** (`9` panel).
 
 ```text
-Create a clean <N>-panel vertical commercial storyboard sheet (<e.g., 3x3 grid layout, 3 columns by 3 rows>, each panel in 9:16 portrait proportion) for <product>.
+Create a clean single-sheet <N>-panel vertical UGC-style storyboard (<grid: 2x3 for 6 panels, 2x4 for 7-8 panels, 3x3 for 9 panels>, each panel in 9:16 portrait proportion) for <product>.
 [PRODUCT IDENTITY LOCK]: Strictly match exact shape, proportions, colors, materials, textures, logos, and component count from the attached original product reference photo. Zero marketplace UI or watermarks.
-[HAND & ENVIRONMENT LOCK]: ...
-PANEL 01 (00:00.0–00:01.2): ...
+[CONTINUITY ANCHORS]: Keep the exact same Indonesian adult hand/casual home sleeve, ONE ordinary everyday Indonesian home room (plain painted wall, standard ceramic tile or simple wooden table, NOT a luxury apartment or white studio), soft natural window daylight, and keep the product centered in the middle zone across every panel.
+PANEL 01 (00:00–00:02): ...
 ...
-PANEL <N> (00:13.1–00:15.0): ...
-Style: Realistic commercial film storyboard frames, sharp focus, authentic lighting, tiny clean panel numbers (1..<N>) in top-left corners only, minimal directional arrows, no speech bubbles, no text clutter.
+PANEL <N> (00:13–00:15): ...
+Style: Realistic authentic Indonesian everyday home phone-shot storyboard frames, sharp focus, natural indoor daylight, tiny clean panel numbers (1..<N>) in top-left corners only, minimal directional arrows, no speech bubbles, no text clutter, no luxury studio look.
 ```
-
----
-
-## 5. Quality Control Checklist (`/turbo`)
-
-**Single-Pass Efficiency, Duration & Clip Strategy**
-- [ ] Total video tepat `15.0` detik (`00:00.0–00:15.0`).
-- [ ] Storyboard termuat tajam dalam **1 lembar tunggal** (`8–10` panel, ideal `9` panel `3×3`), tanpa panel `< 0.6` detik tanpa tujuan kreatif jelas.
-- [ ] Mode A menyediakan **1 Master Prompt langsung `15` seconds** untuk sekali jalan, serta Mode B cadangan (`≤ 10` dtk/klip & per panel) memakai bilangan bulat tanpa koma/desimal.
-
-**Storytelling**
-- [ ] Hook menarik di `00:00–00:01.2`.
-- [ ] Produk diperlihatkan dengan jelas sejak awal.
-- [ ] Demonstrasi, detail fitur, dan manfaat tersampaikan secara visual.
-- [ ] Ending memiliki showcase & CTA jujur yang jelas di zona aman.
-
-**Pacing**
-- [ ] Ritme dinamis, tidak terlalu lambat dan tidak terburu-buru.
-- [ ] Tidak ada pergantian klip yang membingungkan dan tidak ada aksi penting yang terpotong sebelum selesai.
-
-**Visual**
-- [ ] Produk konsisten 100% dengan referensi asli, tanpa deformasi.
-- [ ] Gerakan tangan & kamera realistis, transisi natural, dan visual antar-panel bervariasi.
-
-**Audio**
-- [ ] Musik sesuai karakter produk, SFX tersinkronisasi dengan cut/gerakan, bebas *clipping*, dan VO opsional (bila ada) terukur `≤ 5,0` suku kata/detik.
