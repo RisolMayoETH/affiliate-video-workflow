@@ -135,7 +135,7 @@ Dipakai bila generator terbatas `5–10` detik per generasi:
 ## 10. Text Overlay & CTA (Selaras Hard Integrity Gate HCE)
 
 - **Text Overlay Maksimal `2–3` Pergantian:** Singkat, tipografi jelas, tidak menutupi produk maupun zona UI platform (atas `14%`, kanan `16%`, bawah `28%`). Jangan mengulang teks layar kata per kata di dalam VO.
-- **CTA:** Singkat, natural, sesuai platform (TikTok default: `"Cek di keranjang kuning!"`; Reels: `"Cek link di bio!"`).
+- **CTA:** Singkat, natural, sesuai platform (`"Cek detailnya di bawah ya!"`, `"Cek link produknya sekarang!"`, `"Lihat detail variannya sekarang!"`; **dilarang menyebut `"keranjang kuning"` di dalam Voice Over**).
 - **Gerbang Integritas (Wajib):** Dilarang mengklaim kelangkaan palsu, diskon fiktif, atau klise AI kosong tanpa bukti produk.
 
 ---
@@ -188,7 +188,7 @@ Sertakan **1 prompt gambar storyboard tunggal** (`2×3` untuk `6` panel, `2×4` 
 - [ ] Musik sesuai suasana rumahan, SFX nyata tersinkronisasi, bebas *clipping*; tidak ada tabel ringkasan terpisah; setiap panel tampil satu kali; urutan output tepat `1–8` dengan `## Voice Over` paling akhir.
 
 **Voice Over**
-- [ ] Hanya ada `1` versi VO terbaik `15` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, angka ditulis huruf/kata, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 15` *(atau `N/A`)*.
+- [ ] Hanya ada `1` versi VO terbaik `15` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, tidak menyebut `"keranjang kuning"`, angka ditulis huruf/kata, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 15` *(atau `N/A`)*.
 
 ---
 
@@ -211,7 +211,7 @@ Bagian `## Voice Over` wajib berada **paling akhir** setelah `Editing & Final As
 
 - Gunakan [Conversion Copywriting](../shared/conversion-copywriting.md) (`§1–3`) dan [Buyer Psychology](../shared/buyer-psychology.md) (`§2–4`), dengan mematuhi **Hard Integrity Gate**.
 - **Kapan VO digunakan:** Secara default, **gunakan VO** untuk memperjelas masalah, demo, bukti bahan, dan CTA dalam `15` detik. Jika visual + SFX sudah jauh lebih kuat tanpa bicara, tampilkan `**VOICE OVER — TIDAK DIGUNAKAN**` + `1–2` kalimat alasan singkat (tanpa membuat `_vo-timing.md`).
-- **Aturan Penulisan & Dialogue Engine (`dialogue-engine.md`):** Bahasa lisan Indonesia seperti teman (*nggak*, *banget*, *kirain*, *ternyata*, *langsung*), selaras alur video, jangan membaca teks layar kata per kata, CTA sesuai platform (TikTok `"Cek di keranjang kuning!"`, Reels `"Cek link di bio!"`), tepat **`1` versi terbaik**, target **`5,0` suku kata/detik** (rentang nyaman **`4,5–5,5`** sk/dtk, mis. **`64–78` suku kata** dalam `15` detik; batas maksimal **`6,0`** sk/dtk), kepadatan tiap segmen **`60%–105%`**, **seluruh angka ditulis huruf/kata**, jeda dengan tanda baca.
+- **Aturan Penulisan & Dialogue Engine (`dialogue-engine.md`):** Bahasa lisan Indonesia seperti teman (*nggak*, *banget*, *kirain*, *ternyata*, *langsung*), selaras alur video, jangan membaca teks layar kata per kata, **dilarang keras menyebut `"keranjang kuning"` di dalam VO** (gunakan CTA natural seperti `"Cek detailnya di bawah ya!"`, `"Cek link produknya sekarang!"`, atau `"Lihat detail variannya sekarang!"`), tepat **`1` versi terbaik**, target **`5,0` suku kata/detik** (rentang nyaman **`4,5–5,5`** sk/dtk, mis. **`64–78` suku kata** dalam `15` detik; batas maksimal **`6,0`** sk/dtk), kepadatan tiap segmen **`60%–105%`**, **seluruh angka ditulis huruf/kata**, jeda dengan tanda baca.
 - **Validasi Wajib via `_vo-timing.md`:** Tulis file internal `turbo-15s/_vo-timing.md` berisi `## Tabel Timing Dialog` berurutan `00:00` hingga `00:15` memakai **timestamp bilangan bulat** (segmen hening memakai `"[jeda]"`), pastikan gabungan baris non-`[jeda]` sama persis dengan blok salin, dan jalankan:
   `python .agents/skills/shared/scripts/dialogue_timing.py ./campaigns/<slug>/turbo-15s/_vo-timing.md --max-duration 15`
   Revisi hingga status `LOLOS` dan laporkan hasil nyatanya.

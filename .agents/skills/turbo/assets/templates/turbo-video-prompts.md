@@ -98,7 +98,7 @@ Duration: <Y> seconds. Vertical 9:16 authentic everyday Indonesian home affiliat
 3. **Sinkronisasi Audio, SFX & Voice Over (`## Voice Over`):**
    - Tambahkan BGM ringan rumahan dan selaraskan SFX nyata pada titik aksi/cut.
    - Tempatkan rekaman/TTS VO dari `## Voice Over` tepat pada rentang waktu segmen di `_vo-timing.md` (mis. `00:00–00:05`, `00:05–00:11`, `00:11–00:15`); atur VO di **`-6 dBFS`** dan turunkan BGM ke **`-22 dBFS`**. *(Lewati bila VO tidak digunakan.)*
-4. **Penempatan Text Overlay & CTA (Maks. `2–3` Pergantian):** Teks manfaat singkat di zona `20%–32%` atau `60%–70%` dan CTA jujur di atas zona `28%` bawah layar (`"Cek di keranjang kuning!"` / `"Cek link di bio!"`).
+4. **Penempatan Text Overlay & CTA (Maks. `2–3` Pergantian):** Teks manfaat singkat di zona `20%–32%` atau `60%–70%` dan CTA jujur di atas zona `28%` bawah layar (`"Cek detailnya di bawah ya!"` / `"Cek link produknya sekarang!"` — bebas `"keranjang kuning"` di VO).
 
 ---
 
@@ -119,7 +119,7 @@ Duration: <Y> seconds. Vertical 9:16 authentic everyday Indonesian home affiliat
 - [ ] Musik sesuai suasana rumahan, SFX nyata tersinkronisasi, bebas *audio clipping*; tidak ada tabel ringkasan terpisah; setiap panel tampil satu kali; urutan output tepat `1–8` dengan `## Voice Over` paling akhir.
 
 **Voice Over**
-- [ ] Hanya ada `1` versi VO terbaik `15` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, angka ditulis huruf/kata, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 15` *(atau `N/A`)*.
+- [ ] Hanya ada `1` versi VO terbaik `15` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, tanpa kata `"keranjang kuning"`, angka ditulis huruf/kata, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 15` *(atau `N/A`)*.
 
 ---
 
@@ -128,7 +128,7 @@ Duration: <Y> seconds. Vertical 9:16 authentic everyday Indonesian home affiliat
 **VOICE OVER — 15 DETIK**
 
 ```text
-<Tulis satu naskah VO 15 detik terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, jeda dengan tanda baca>
+<Tulis satu naskah VO 15 detik terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, tanpa kata "keranjang kuning", jeda dengan tanda baca>
 ```
 
 - **Voice character:** <karakter suara yang direkomendasikan>

@@ -27,9 +27,9 @@ Sesuaikan penempatan keranjang dengan platform target:
 
 - **Soft-Urgency**: "Mumpung stok variannya masih lengkap, langsung cek di keranjang kiri bawah ya."
 - **Problem-Closer**: "Biar nggak repot manjat kursi lagi pas beberes, mending siapin satu dari keranjang sekarang."
-- **Value-Check**: "Coba deh intip harga promonya hari ini di keranjang kuning, siapa tahu lagi dapet potongan."
+- **Value-Check**: "Coba deh intip harga promonya hari ini di tautan produk di bawah, siapa tahu lagi dapet potongan."
 - **Dual-Platform (TikTok & Reels)**:
-  - TikTok: "...klik keranjang kuning di pojok kiri bawah sebelum kehabisan."
+  - TikTok: "...klik keranjang di pojok kiri bawah sebelum kehabisan."
   - Instagram / Facebook Reels: "...link produknya udah aku taruh di bio / komentar tersemat, tinggal klik aja."
 - **Direct Hard-Sell**: "Kalau butuh yang praktis dan kepake tiap minggu, langsung checkout lewat keranjang sekarang."
 
@@ -54,3 +54,4 @@ Gunakan kombinasi seimbang maksimal 5–6 tagar per unggahan:
 - Satu video hanya boleh memiliki **1 pesan utama** dan **1 CTA utama**.
 - Hindari jargon bahasa Inggris berlebihan jika kata Indonesianya lebih hidup dan jujur.
 - Jangan menulis angka atau simbol matematis mentah di dalam teks naskah dialog VO (lihat panduan penulisan di `dialogue-engine.md`).
+- **Dilarang keras menyebut `"keranjang kuning"` di dalam naskah Voice Over (VO).** Gunakan ajakan natural seperti `"Cek detailnya di bawah ya!"`, `"Cek link produknya sekarang!"`, atau `"Lihat detail variannya sekarang!"`.

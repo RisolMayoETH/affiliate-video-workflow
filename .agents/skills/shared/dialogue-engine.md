@@ -47,6 +47,7 @@ Panduan kapasitas kata untuk berbagai durasi panel variabel:
 - **Gunakan Bahasa Lisan:** Pakai *nggak*, *banget*, *nih*, *tuh*, *serius*, *jujur*, *kebetulan*, *langsung*, sesuai target audiens (hindari "produk ini sangat direkomendasikan untuk Anda miliki").
 - **Tandai Penekanan Emosi:** Di arahan audio `/video`, jelaskan intonasi (misal: *nada gemas/relatable di hook → nada takjub/mantap saat pembuktian → nada antusias mengajak di CTA*).
 - **Jangan Korbankan Kejelasan:** Jika satu adegan terasa terlalu padat, ringkas kata atau perpanjang durasi panel di storyboard alih-alih memaksa bicara cepat.
+- **Dilarang Menyebut "Keranjang Kuning" di VO:** Jangan pernah menulis atau mengucapkan frasa `"keranjang kuning"` di dalam naskah Voice Over. Gunakan ajakan natural seperti *"Cek detailnya di bawah ya!"*, *"Cek link produknya sekarang!"*, atau *"Lihat detail variannya sekarang!"*.
 
 ## 5. Format Baku `## Tabel Timing Dialog` & Urutan Timestamp
 

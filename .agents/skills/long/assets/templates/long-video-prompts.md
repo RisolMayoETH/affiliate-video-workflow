@@ -92,7 +92,7 @@ No sudden lighting or room jump, no product morphing or color shift, no missing 
 4. **Penempatan Voice Over (`## Voice Over`):** Tempatkan rekaman/TTS VO tepat pada rentang waktu segmen yang tervalidasi di `_vo-timing.md` (mis. `00:00–00:04`, `00:04–00:10`, `00:10–00:14`, `00:14–00:17`, `00:17–00:20`); atur VO sekitar **`-6 dBFS`** dan turunkan BGM ke sekitar **`-22 dBFS`**. *(Lewati jika VO tidak digunakan.)*
 5. **Penempatan Text Overlay & CTA (Maks. `3` Pergantian):**
    - Teks 1 (hook/masalah singkat) & Teks 2 (manfaat/bukti): zona aman `20%–32%` atau `60%–70%` tanpa menutupi produk.
-   - CTA akhir (`00:17–00:20`, di atas zona `28%` bawah): kalimat singkat jujur (`"Cek di keranjang kuning!"` untuk TikTok atau `"Cek link di bio!"` untuk Reels).
+   - CTA akhir (`00:17–00:20`, di atas zona `28%` bawah): kalimat singkat jujur (`"Cek detailnya di bawah ya!"` atau `"Cek link produknya sekarang!"` — bebas `"keranjang kuning"` di VO).
 
 ---
 
@@ -116,7 +116,7 @@ No sudden lighting or room jump, no product morphing or color shift, no missing 
 - [ ] Tidak ada tabel ringkasan terpisah; setiap panel tampil satu kali; urutan output tepat `1–8` dengan `## Voice Over` paling akhir.
 
 **Voice Over**
-- [ ] Hanya ada `1` versi VO terbaik `20` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, angka ditulis huruf/kata, tanpa klaim tak terverifikasi.
+- [ ] Hanya ada `1` versi VO terbaik `20` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, tanpa kata `"keranjang kuning"`, angka ditulis huruf/kata, tanpa klaim tak terverifikasi.
 - [ ] File internal `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 20` *(atau `N/A`)*.
 
 ---
@@ -126,7 +126,7 @@ No sudden lighting or room jump, no product morphing or color shift, no missing 
 **VOICE OVER — 20 DETIK**
 
 ```text
-<Tulis satu naskah VO 20 detik terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, jeda dengan tanda baca>
+<Tulis satu naskah VO 20 detik terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, tanpa kata "keranjang kuning", jeda dengan tanda baca>
 ```
 
 - **Voice character:** <karakter suara yang direkomendasikan>

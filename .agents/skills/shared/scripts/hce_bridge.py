@@ -631,7 +631,7 @@ def run_hce_analysis(
 
 def _build_platform_cta_line(platform: str, short_name: str, style: str) -> str:
     if platform == "tiktok":
-        return f"Cek varian dan detail {short_name} di keranjang kuning kiri bawah sekarang."
+        return f"Cek varian dan detail {short_name} di keranjang kiri bawah sekarang."
     if platform == "shopee_video":
         return f"Klik tautan produk di keranjang Shopee untuk cek detail {short_name}."
     if platform == "instagram_reels":
@@ -1712,9 +1712,9 @@ def _build_natural_scene_vo_candidates(
     if role == "cta_closing":
         if platform == "tiktok":
             return [
-                f"Cek varian {sp_short} di keranjang kuning ya!",
-                "Detailnya ada di keranjang kuning ya!",
-                "Cek keranjang kuning kiri bawah sekarang!",
+                f"Cek varian {sp_short} di keranjang kiri bawah ya!",
+                "Detailnya ada di keranjang bawah ya!",
+                "Cek produknya di keranjang kiri bawah sekarang!",
                 f"Cek detail {sp_short} di keranjang kiri bawah!",
             ]
         if platform == "shopee_video":

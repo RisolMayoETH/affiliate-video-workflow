@@ -53,7 +53,7 @@ No product morphing or color shift, no missing or invented parts, no logo distor
 4. **Penempatan Voice Over (`## Voice Over`):** Tempatkan rekaman/TTS VO tepat pada rentang waktu segmen yang tervalidasi di `_vo-timing.md` (mis. `00:00–00:04`, `00:04–00:08`, `00:08–00:10`) agar tidak menabrak transisi visual; atur VO sekitar **`-6 dBFS`** dan turunkan BGM ke sekitar **`-22 dBFS`**. *(Lewati jika VO tidak digunakan.)*
 5. **Penempatan Text Overlay & CTA (Maks. `2` Pergantian):**
    - Teks singkat manfaat utama (`1` kali tampil): zona aman `20%–32%` atau `60%–70%` tinggi layar tanpa menutupi produk.
-   - CTA akhir (`00:08–00:10`, di atas zona `28%` bawah layar): gunakan kalimat singkat jujur (`"Cek di keranjang kuning!"` untuk TikTok atau `"Cek link di bio!"` untuk Reels) tanpa klaim kelangkaan/diskon palsu.
+   - CTA akhir (`00:08–00:10`, di atas zona `28%` bawah layar): gunakan kalimat singkat jujur (`"Cek detailnya di bawah ya!"` atau `"Cek link produknya sekarang!"` — bebas `"keranjang kuning"` di VO) tanpa klaim kelangkaan/diskon palsu.
 
 ---
 
@@ -84,7 +84,7 @@ No product morphing or color shift, no missing or invented parts, no logo distor
 
 **Voice Over**
 - [ ] Hanya ada `1` versi VO terbaik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman yang natural, selaras 4 babak, tanpa mengulang teks layar kata per kata.
-- [ ] Seluruh angka ditulis dengan huruf/kata (tanpa digit), dan tanpa klaim yang tidak terverifikasi.
+- [ ] Seluruh angka ditulis dengan huruf/kata (tanpa digit), tanpa kata `"keranjang kuning"`, dan tanpa klaim yang tidak terverifikasi.
 - [ ] File internal `_vo-timing.md` lolos validasi `dialogue_timing.py` *(atau `N/A` bila VO tidak digunakan)*.
 
 ---
@@ -94,7 +94,7 @@ No product morphing or color shift, no missing or invented parts, no logo distor
 **VOICE OVER — 10 DETIK**
 
 ```text
-<Tulis satu naskah VO terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, jeda dengan tanda baca>
+<Tulis satu naskah VO terbaik lengkap dari awal sampai akhir — bahasa lisan natural kayak teman, angka ditulis huruf, tanpa kata "keranjang kuning", jeda dengan tanda baca>
 ```
 
 - **Voice character:** <karakter suara yang direkomendasikan>

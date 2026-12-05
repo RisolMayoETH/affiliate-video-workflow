@@ -112,7 +112,7 @@ Sebelum menyusun panel, lakukan analisis produk berbasis bukti (`[TERVERIFIKASI]
 ## 9. Text Overlay & CTA (Selaras Hard Integrity Gate HCE)
 
 - **Text Overlay Maksimal `3` Pergantian:** Dalam durasi `20` detik, teks overlay berganti paling banyak **`3` kali** (`1` teks hook/masalah di awal, `1` teks manfaat/bukti di tengah, `1` CTA penutup di akhir). Jangan menutupi produk maupun zona UI platform (atas `14%`, kanan `16%`, bawah `28%`). Jangan mengulang teks layar kata per kata di dalam VO.
-- **CTA:** Singkat, natural, sesuai platform (TikTok default: `"Cek di keranjang kuning!"`; Reels: `"Cek link di bio!"`).
+- **CTA:** Singkat, natural, sesuai platform (`"Cek detailnya di bawah ya!"`, `"Cek link produknya sekarang!"`, `"Lihat detail variannya sekarang!"`; **dilarang menyebut `"keranjang kuning"` di dalam Voice Over**).
 - **Gerbang Integritas (Wajib):** Dilarang mengklaim kelangkaan palsu, diskon fiktif, atau klise AI kosong tanpa bukti produk.
 
 ---
@@ -181,7 +181,7 @@ Sebelum menyelesaikan output `/long`, periksa dan isi seluruh kotak cek ini (can
 - [ ] Tidak ada tabel ringkasan terpisah; setiap panel tampil satu kali; urutan output tepat `1–8` dengan `## Voice Over` paling akhir.
 
 **Voice Over**
-- [ ] Hanya ada `1` versi VO terbaik `20` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, angka ditulis huruf/kata, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 20` *(atau `N/A`)*.
+- [ ] Hanya ada `1` versi VO terbaik `20` detik (atau dinyatakan tidak digunakan dengan alasan singkat), gaya percakapan teman natural, tidak menyebut `"keranjang kuning"`, angka ditulis huruf/kata, tanpa klaim tak terverifikasi, dan `_vo-timing.md` lolos validasi `dialogue_timing.py --max-duration 20` *(atau `N/A`)*.
 
 ---
 
@@ -210,7 +210,7 @@ Bagian `## Voice Over` wajib berada **paling akhir** setelah `Editing & Final As
 ### Aturan Penulisan & Dialogue Engine (`dialogue-engine.md`)
 - **Bahasa Indonesia Lisan Seperti Teman:** Pakai bahasa sehari-hari (*nggak*, *banget*, *kirain*, *ternyata*, *langsung*), hindari bahasa brosur formal atau klise AI.
 - **Selaras 2 Klip & Tidak Repetitif:** Ikuti alur `Hook Masalah → Demo → Hasil/Jawab Ragu → CTA` tanpa membaca teks layar kata per kata dan tanpa klaim fiktif.
-- **CTA Sesuai Platform:** TikTok default `"Cek di keranjang kuning!"`; Reels `"Cek link di bio!"`.
+- **CTA VO Natural & Bebas "Keranjang Kuning" (Wajib):** **Dilarang keras menyebut `"keranjang kuning"` di dalam naskah Voice Over.** Gunakan ajakan natural seperti `"Cek detailnya di bawah ya!"`, `"Cek link produknya sekarang!"`, atau `"Lihat detail variannya sekarang!"`.
 - **Tepat 1 Versi Terbaik:** Jangan membuat beberapa alternatif VO tanpa diminta.
 - **Laju Bicara & Angka:** Target **`5,0` suku kata/detik** (rentang nyaman **`4,5–5,5`** sk/dtk, mis. **`85–105` suku kata** dalam `20` detik; batas maksimal **`6,0`** sk/dtk), kepadatan tiap segmen **`60%–105%`**. **Seluruh angka wajib ditulis dengan huruf/kata** (dilarang digit). Gunakan tanda baca (`…` atau titik) untuk jeda di blok salin.
 - **Validasi Wajib via `_vo-timing.md`:** Tulis file internal `long-20s/_vo-timing.md` berisi `## Tabel Timing Dialog` berurutan `00:00` hingga `00:20` memakai **timestamp bilangan bulat** (segmen hening memakai `"[jeda]"`), pastikan gabungan baris non-`[jeda]` sama persis dengan blok salin, dan jalankan:
